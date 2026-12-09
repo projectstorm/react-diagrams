@@ -53,7 +53,7 @@ const link = port1.link<DefaultLinkModel>(port2);
 link.addLabel('Hello World!');
 ```
 
-Great! Now we have setup a simple diagram. All thats left to do, is create a **DiagramModel** to contain everything, add all the elements to it, and then add it to the engine.
+Great! Now we have setup a simple diagram. All that's left to do, is create a **DiagramModel** to contain everything, add all the elements to it, and then add it to the engine.
 
 ```typescript
 const model = new DiagramModel();
