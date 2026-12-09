@@ -49,7 +49,7 @@ This library now has a more modular design and you can import just the core \(co
 yarn add @projectstorm/react-diagrams-core
 ```
 
-this is built ontop of the evolving **react-canvas-core** library
+this is built on top of the evolving **react-canvas-core** library
 
 ```text
 yarn add @projectstorm/react-canvas-core

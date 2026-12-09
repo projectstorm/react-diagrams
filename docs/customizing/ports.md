@@ -64,7 +64,7 @@ class PortModel{
 }
 ```
 
-In the above definition, the port argument is the source port that the incoming link is connected to. By default, the method returns true, but you can extend this and overide this method to do more advanced checks.
+In the above definition, the port argument is the source port that the incoming link is connected to. By default, the method returns true, but you can extend this and override this method to do more advanced checks.
 
 The `DefaultPortModel` provided in the defaults package, makes use of this principle to only allow `Out` ports to connect to `In` ports:
 
